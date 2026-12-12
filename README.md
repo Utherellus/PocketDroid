@@ -4,7 +4,7 @@
 
 **Your real phone. Inside the game.**
 
-PocketDroid connects a physical Android smartphone to the in-game phone in a compatible VODKA environment. It is an independent, unofficial experimental project, not affiliated with Rockstar Games, Take-Two, Google or the upstream projects.
+PocketDroid connects a physical Android smartphone to the in-game phone in a compatible VODKA environment. It is an independent, unofficial experimental project, not affiliated with Rockstar Games, Take-Two or the upstream projects.
 
 ## Features
 
